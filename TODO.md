@@ -45,6 +45,7 @@
 
 ## Decisions
 
+- **Logo (2026-12-09)**: official logo taken from the header of https://www.youless.nl (youlessLogoSite.png); /voorwaarden.html has no logo or brand rule; holder PostFossil B.V. read in the footer. Trademark notice added.
 - **Versions**: 0.1.0 set once by hand when leaving the template (package,
   lock file, manifest, image tag), as for the sibling integrations; the
   Release workflow owns them from now on (the first patch release gives

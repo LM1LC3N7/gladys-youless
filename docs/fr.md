@@ -139,3 +139,5 @@ Logique de lecture portée de
 [youless-api](https://github.com/gjong/youless-python-bridge) (MIT, Gerben
 Jongerius), liste des valeurs inspirée de l'intégration YouLess de Home
 Assistant (Apache-2.0). Code de l'intégration sous licence Apache-2.0.
+
+YouLess et son logo sont des marques de PostFossil B.V.. Cette intégration est non officielle, sans lien avec PostFossil B.V. ni approuvée par PostFossil B.V..

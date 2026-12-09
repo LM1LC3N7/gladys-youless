@@ -96,3 +96,5 @@ the multi-arch image to GHCR and publishes the GitHub Release.
 Apache-2.0 (`LICENSE`). The logic ported from youless-api remains under its
 MIT license, reproduced in full in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md)
 (also shipped in the Docker image).
+
+YouLess and its logo are trademarks of PostFossil B.V.. This integration is unofficial and is not affiliated with, endorsed or sponsored by PostFossil B.V..

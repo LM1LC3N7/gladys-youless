@@ -128,3 +128,5 @@ Reading logic ported from
 [youless-api](https://github.com/gjong/youless-python-bridge) (MIT, Gerben
 Jongerius), list of values inspired by the YouLess integration of Home
 Assistant (Apache-2.0). Integration code under the Apache-2.0 license.
+
+YouLess and its logo are trademarks of PostFossil B.V.. This integration is unofficial and is not affiliated with, endorsed or sponsored by PostFossil B.V..

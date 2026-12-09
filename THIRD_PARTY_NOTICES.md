@@ -51,3 +51,5 @@ SOFTWARE.
 <https://github.com/home-assistant/core/tree/dev/homeassistant/components/youless>
 (Apache-2.0, the Home Assistant authors), consulted for the list of the
 values a YouLess gives and the 10-second polling. No code is copied from it.
+
+YouLess and its logo are trademarks of PostFossil B.V.. This integration is unofficial and is not affiliated with, endorsed or sponsored by PostFossil B.V..
